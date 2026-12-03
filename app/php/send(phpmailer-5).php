@@ -8,8 +8,8 @@ $mail->isSMTP();
 $mail->SMTPDebug = 2;
 $mail->Host = 'smtp.yandex.ru'; 
 $mail->SMTPAuth = true; 
-$mail->Username = 'SKIF9476'; // Ваш логин в Яндексе. Именно логин, без @yandex.ru
-$mail->Password = 'Пароль'; // Ваш пароль
+$mail->Username = ''; // Ваш логин в Яндексе. Именно логин, без @yandex.ru
+$mail->Password = ''; // Ваш пароль
 $mail->SMTPSecure = 'ssl'; 
 $mail->Port = 465;
 $mail->CharSet = 'UTF-8'; 
